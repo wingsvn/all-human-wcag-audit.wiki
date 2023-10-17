@@ -112,8 +112,6 @@ Voor de screenreader test heb ik de Voice-over laten runnen op de website. Met e
 * Hij gaat door de slideshow. Je krijgt dan : "jump to the next slide" te horen. Maar deze slides hebben verder geen toegevoegde waarde, want het zijn alleen foto's. De slides die eventueel wel een link hebben, hebben diezelfde link ook al in de menu-bar staan. Dus in principe is de voice-over op de slideshow overbodig.
 * Veel non-interactieve elementen worden opgelezen. Voorbeelden zijn: de tekst onder het kopje 'contactgegevens', de afbeelding inNoord heeft geen [alt], hier in plaats wordt de http van de afbeelding opgelezen.
 
-
-<img width="231" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/86783bfd-e77a-4b92-9d7e-12f2c34f4bdc">
 <img width="250" alt="Scherm­afbeelding 2023-10-17 om 23 09 34" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/fa22973a-c64d-4457-a6ad-03c97b206e90">
 
 
