@@ -4,9 +4,9 @@ Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf 
 
 # lighthouse audit
 
-Met lighthouse audit heb ik en test gerund op de toegankelijkheid van de site van basisschool De vierwindstreken. 
+Met lighthouse audit heb ik een test gerund op de toegankelijkheid van de website van basisschool De vierwindstreken. 
 
-<img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c2373f3a-74fe-41a4-bd6c-f042c7b0bbc5">
+<img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c46ce7ac-2e81-4fcd-b91a-4952fafc7d7e">
 
 
 Hieruit kwam de score 71 en dit waren de bevindingen:
@@ -92,6 +92,50 @@ oplossing:
 * De link een andere stijling geven dan de omringende tekst, zodat de onderscheiding niet afhankelijk is van de kleur.
 
 # handmatige toegankelijkheidstest
+
+## keyboard test
+
+Na de Lighthouse audit heb ik de handmatige keyboard test uitgevoerd. Hierbij controleer ik de website op toegankelijkheid door door de website heen te tabben. Het volgende viel mij op:
+
+* Het gaat volgens de DOM order
+* De interactieve elementen in de menu-bar hebben geen focus ring of iets dergelijks. Het is dus moeilijk te navigeren op de website door alleen te tabben, want je weet niet waar je bent op de pagina. Op de rest van de home-pagina krijg je ook geen enkele interactieve element zichtbaar via tabben.
+* Op de overige pagina's binnen de vierwindstreken zijn de interactieve elementen wel beter zichtbaar, deze elementen zijn namelijk onderstreept, wanneer je er met de tab overheen gaat, maar er is nog steeds geen sprake van een focus ring of outline.
+
+<img width="275" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/b24dce81-fc0a-46ad-bd3d-bb1f6400b803">
+<img width="275" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/1cd4bd7f-ae3b-4284-9fbb-747eeb364213">
+
+
+
+## screenreader test
+
+Voor de screenreader test heb ik de Voice-over laten runnen op de website. Met een screenreader is de website een stuk toegankelijker dan met de keyboard. 
+* De voice-over gaat op DOM order.
+* Interactieve elementen op de homepagina hebben wel een focus ring.
+
+* Hij gaat door de slideshow. Je krijgt dan : "jump to the next slide" te horen. Maar deze slides hebben verder geen toegevoegde waarde, want het zijn alleen foto's. De slides die eventueel wel een link hebben, hebben diezelfde link ook al in de menu-bar staan. Dus in principe is de voice-over op de slideshow overbodig.
+
+* Veel non-interactieve elementen worden opgelezen. Voorbeelden zijn: de tekst onder het kopje 'contactgegevens', de afbeelding inNoord heeft geen [alt], hier in plaats wordt de http van de afbeelding opgelezen.
+
+
+<img width="1105" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/a5a49855-af4e-46da-a7bf-b2b346857a48">
+
+
+## interactive elements test
+
+Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van interactieve elementen.
+
+* In de teksten zijn de interactieve elementen weergegeven in een andere kleur. Voor de meeste gebruikers zal dit geen probleem zijn. Maar iemand met een (tijdelijke) visuele beperking zal dit moeilijk of zelfs niet te onderscheiden zijn van de omringende tekst. 
+* Interactieve- en niet-interactieve elementen hebben dezelfde stijling en zijn niet te onderscheiden van elkaar.
+* Bij het hoveren over een interactieve element, kleuren ze nog eens in een andere kleur en krijg je een onderstreping, maar dit is niet toegankelijk voor visueel beperkten.
+
+<img width="213" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/5793aa3e-1767-46f7-9698-f6598c0dd5ac">
+
+
+## heading and landmark test
+
+Voor de navigatiebar is er wel gebruikt van de heading hiërarchie, maar verder op de pagina vrij weinig.
+
+
 
 
 
