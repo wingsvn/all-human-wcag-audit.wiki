@@ -6,13 +6,12 @@ Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf 
 
 ## toegankelijkheidsproblemen
 
-Met lighthouse audit heb ik een test gerund op de toegankelijkheid van de website van basisschool De vierwindstreken. 
+Met lighthouse audit heb ik een test gerund op de toegankelijkheid van de website van basisschool De vierwindstreken. Hieruit kwam de score 71 en dit waren de bevindingen:
 
 <img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c46ce7ac-2e81-4fcd-b91a-4952fafc7d7e">
 
 
 
-Hieruit kwam de score 71 en dit waren de bevindingen:
 
 
 _**names and labels**_
