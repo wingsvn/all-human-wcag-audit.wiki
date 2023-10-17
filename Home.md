@@ -113,7 +113,8 @@ Voor de screenreader test heb ik de Voice-over laten runnen op de website. Met e
 * Veel non-interactieve elementen worden opgelezen. Voorbeelden zijn: de tekst onder het kopje 'contactgegevens', de afbeelding inNoord heeft geen [alt], hier in plaats wordt de http van de afbeelding opgelezen.
 
 
-<img width="1105" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/a5a49855-af4e-46da-a7bf-b2b346857a48">
+<img width="231" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/86783bfd-e77a-4b92-9d7e-12f2c34f4bdc">
+<img width="250" alt="Scherm­afbeelding 2023-10-17 om 23 09 34" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/fa22973a-c64d-4457-a6ad-03c97b206e90">
 
 
 ## interactive elements test
@@ -125,8 +126,6 @@ Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van int
 * Bij het hoveren over een interactieve element, kleuren ze nog eens in een andere kleur en krijg je een onderstreping, maar dit is niet toegankelijk voor visueel beperkten.
 
 <img width="213" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/5793aa3e-1767-46f7-9698-f6598c0dd5ac">
-<img width="250" alt="Scherm­afbeelding 2023-10-17 om 23 09 34" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/fa22973a-c64d-4457-a6ad-03c97b206e90">
-
 
 
 ## heading and landmark test
