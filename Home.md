@@ -125,6 +125,8 @@ Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van int
 * Bij het hoveren over een interactieve element, kleuren ze nog eens in een andere kleur en krijg je een onderstreping, maar dit is niet toegankelijk voor visueel beperkten.
 
 <img width="213" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/5793aa3e-1767-46f7-9698-f6598c0dd5ac">
+<img width="250" alt="Scherm­afbeelding 2023-10-17 om 23 09 34" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/fa22973a-c64d-4457-a6ad-03c97b206e90">
+
 
 
 ## heading and landmark test
