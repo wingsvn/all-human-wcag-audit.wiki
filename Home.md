@@ -8,9 +8,10 @@ Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf 
 
 Met lighthouse audit heb ik en test gerund op de toegankelijkheid van de site van basisschool De vierwindstreken. 
 
-<img width="454" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c2373f3a-74fe-41a4-bd6c-f042c7b0bbc5">
+<img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c2373f3a-74fe-41a4-bd6c-f042c7b0bbc5">
 
 Hieruit kwam de score 71 en dit waren de bevindingen:
+
 
 _**names and labels**_
 
@@ -34,6 +35,8 @@ oplossing
 * Zo kunnen mensen met een visuele beperking die een schermlezer gebruiken makkelijker navigeren door de website.
 * eg. in dit geval gaat het om een menu bar, dus een alternatieve beschrijving zou kunnen zijn: <a href=http://website.com/>klik hier om de menubar open te klappen</a>
 
+
+
 **_best practices_**
 
 **“ [user-scalable=”no”] is used in ,meta name=”viewport” element or the [maximum-scale] attribute is less than 5”**
@@ -48,6 +51,7 @@ oplossing
 
 * [user-scalable=”yes”] of [user-scalable=”1.0”]
 * [maximum-scale] mag niet lager zijn dan 2
+
 
 
 _**aria**_
@@ -65,6 +69,7 @@ dit houdt in:
 oplossing
 * Geen aria-hidden gebruiken voor de zoekfunctie.
 * Voor de andere elementen kan aria-hidden wel gebruikt worden, deze interactieve elementen komen namelijk 2x voor op de website en dat is overbodig.
+
 
 
 _**contrast**_
