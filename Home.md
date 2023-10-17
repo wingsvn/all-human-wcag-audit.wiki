@@ -33,7 +33,7 @@ dit houdt in:
 oplossing
 * Een alternatieve beschrijving toevoegen aan de link met een duidelijk beschrijving waarvoor de link dient.
 * Zo kunnen mensen met een visuele beperking die een schermlezer gebruiken makkelijker navigeren door de website.
-* eg. in dit geval gaat het om een menu bar, dus een alternatieve beschrijving zou kunnen zijn: <a href=http://website.com/>klik hier om de menubar open te klappen<//a>
+* eg. in dit geval gaat het om een menu bar, dus een alternatieve beschrijving zou kunnen zijn: <a href=http://websitexyz.com/>klik hier om de menubar open te klappen</a>
 
 
 
