@@ -4,9 +4,12 @@ Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf 
 
 # lighthouse audit
 
+## toegankelijkheidsproblemen
+
 Met lighthouse audit heb ik een test gerund op de toegankelijkheid van de website van basisschool De vierwindstreken. 
 
 <img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c46ce7ac-2e81-4fcd-b91a-4952fafc7d7e">
+
 
 
 Hieruit kwam de score 71 en dit waren de bevindingen:
@@ -88,6 +91,11 @@ dit houdt in:
 oplossing:
 * Een minimale contrastverschil aanhouden van 3:1 tussen de link en de omringende tekst
 * De link een andere stijling geven dan de omringende tekst, zodat de onderscheiding niet afhankelijk is van de kleur.
+
+## goede uitkomsten
+
+<img width="461" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/3580b4fd-bc26-4dbb-919c-bb4cd0122ccb">
+
 
 # handmatige toegankelijkheidstest
 
