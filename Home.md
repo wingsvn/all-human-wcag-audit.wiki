@@ -58,7 +58,7 @@ dit houdt in:
 * Deze elementen of informatie zijn niet toegankelijk  voor de eindgebruikers die een hulpmiddel zoals schermlezer gebruiken en zullen dus wat informatie missen.
 * In dit geval gaat het om de zoekfunctie, er is een klikbare (interactieve) afbeelding met een zoekicon, maar hier moet eerst op geklikt worden voor je kan typen in de zoekbar.
 
-<img width="299" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/37f11108-5e26-4a93-83f5-34a3b848280c">
+<img width="275" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/37f11108-5e26-4a93-83f5-34a3b848280c">
 <img width="325" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/3661cec0-8336-40ea-a40b-637e3aeb75d6">
 
 oplossing
