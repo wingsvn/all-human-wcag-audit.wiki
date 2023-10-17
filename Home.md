@@ -1,8 +1,6 @@
-Welcome to the all-human-wcag-audit wiki!
-
 # intro
 
-Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf uitgekozen website, namelijk www.obsvierwindstreken.nl. Ik heb eerst een geautomatiseerde test en vervolgens nog een handmatige test gedaan.
+Ik heb voor de deeltaak WCAG audit een toegankelijkheidstest gedaan op een zelf uitgekozen website, namelijk www.obsvierwindstreken.nl. Ik heb eerst een geautomatiseerde test gedaan en vervolgens nog een handmatige test. 
 
 # lighthouse audit
 
@@ -36,7 +34,6 @@ oplossing
 * eg. in dit geval gaat het om een menu bar, dus een alternatieve beschrijving zou kunnen zijn: a href=http:///website.com/>klik hier om de menubar open te klappen</a
 
 
-
 **_best practices_**
 
 **“ [user-scalable=”no”] is used in ,meta name=”viewport” element or the [maximum-scale] attribute is less than 5”**
@@ -51,8 +48,6 @@ oplossing
 
 * [user-scalable=”yes”] of [user-scalable=”1.0”]
 * [maximum-scale] mag niet lager zijn dan 2
-
-
 
 _**aria**_
 
@@ -69,8 +64,6 @@ dit houdt in:
 oplossing
 * Geen aria-hidden gebruiken voor de zoekfunctie.
 * Voor de andere elementen kan aria-hidden wel gebruikt worden, deze interactieve elementen komen namelijk 2x voor op de website en dat is overbodig.
-
-
 
 _**contrast**_
 
@@ -96,6 +89,11 @@ dit houdt in:
 oplossing:
 * Een minimale contrastverschil aanhouden van 3:1 tussen de link en de omringende tekst
 * De link een andere stijling geven dan de omringende tekst, zodat de onderscheiding niet afhankelijk is van de kleur.
+
+# handmatige toegankelijkheidstest
+
+
+
 
 
 
