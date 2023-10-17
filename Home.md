@@ -8,6 +8,7 @@ Met lighthouse audit heb ik en test gerund op de toegankelijkheid van de site va
 
 <img width="650" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/c2373f3a-74fe-41a4-bd6c-f042c7b0bbc5">
 
+
 Hieruit kwam de score 71 en dit waren de bevindingen:
 
 
