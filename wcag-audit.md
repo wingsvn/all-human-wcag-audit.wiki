@@ -128,7 +128,7 @@ Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van int
 
 * In de teksten zijn de interactieve elementen weergegeven in een andere kleur. Voor de meeste gebruikers zal dit geen probleem zijn. Maar iemand met een (tijdelijke) visuele beperking zal dit moeilijk of zelfs niet te onderscheiden zijn van de omringende tekst. 
 * Interactieve- en niet-interactieve elementen hebben dezelfde stijling en zijn niet te onderscheiden van elkaar.
-* Bij het hoveren over een interactieve element, kleuren ze nog eens in een andere kleur en krijg je een onderstreping, maar dit is niet toegankelijk voor visueel beperkten.
+* Bij het hoveren over een interactieve element, kleuren ze nog eens in een andere kleur en krijg je een onderstreping, maar dit is niet zo toegankelijk voor motorisch beperkten.
 
 <img width="213" alt="image" src="https://github.com/wingsvn/all-human-wcag-audit/assets/144009709/5793aa3e-1767-46f7-9698-f6598c0dd5ac">
 
