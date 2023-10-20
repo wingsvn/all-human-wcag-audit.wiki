@@ -12,8 +12,6 @@ Met lighthouse audit heb ik een test gerund op de toegankelijkheid van de websit
 
 
 
-
-
 _**names and labels**_
 
 **“image elements do not have [alt] attributes”**
@@ -140,8 +138,9 @@ Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van int
 
 
 
+# wcag audit bespreking
 
-
+Ik heb met een groepje van 5 studenten en een tweedejaarsstudent mijn WCAG audit bevindingen en oplossingen gepresenteerd. Ik heb uitgelegd over o.a. de naamgeving, interactieve elementen en contrast.
 
 
 
