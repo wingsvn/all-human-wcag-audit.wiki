@@ -140,7 +140,7 @@ Voor de interactieve elementen test heb ik gekeken naar de zichtbaarheid van int
 
 # wcag audit bespreking
 
-Ik heb met een groepje van 5 studenten en een tweedejaarsstudent mijn WCAG audit bevindingen en oplossingen gepresenteerd. Ik heb uitgelegd over o.a. de naamgeving, interactieve elementen en contrast.
+Ik heb met een groepje van 5 studenten en een tweedejaarsstudent mijn WCAG audit bevindingen en oplossingen gepresenteerd. Ik heb uitgelegd over o.a. de naamgeving, user-scalable, interactieve elementen & contrast en afbeeldingen gebruikt zodat het makkelijker is te visualiseren.
 
 
 
